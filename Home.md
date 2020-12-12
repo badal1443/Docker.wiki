@@ -16,7 +16,7 @@ docker images.
 
 Create image 
 
-docker `image build -t <dockerhubreponame/repo>:<imageName> <dirNameWhereDockerFileexists>`
+**command:** `docker image build -t <dockerhubreponame/repo>:<imageName> <dirNameWhereDockerFileexists>`
 
 example: `docker image build -t badalexample/test imageName .`
 
