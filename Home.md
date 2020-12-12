@@ -4,6 +4,11 @@ Recording all important commands and, use cases and fixes as I go along.
 
 ## Basic Commands
 
+Command | Description
+------------ | -------------
+docker --version | Checks the version of docker installed on the system (node).
+docker images | lists all images present locally on the system
+
 After installing docker desktop on the system, run the command
 
 docker --version
