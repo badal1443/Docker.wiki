@@ -1,8 +1,8 @@
-#Welcome to the Docker wiki created by Badal.
+# Welcome to the Docker wiki created by Badal.
 
 Recording all important commands and, use cases and fixes as I go along.
 
-##Basic Commands
+## Basic Commands
 
 After installing docker desktop on the system, run the command
 
@@ -14,7 +14,7 @@ Run docker images to see the images present in docker in your system.
 
 docker images.
 
-###Create image 
+### Create image 
 
 **command:** `docker image build -t <dockerhubreponame/repo>:<imageName> <dirNameWhereDockerFileexists>`
 
