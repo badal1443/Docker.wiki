@@ -12,21 +12,15 @@ docker container ls -a | lists all containers. Visit this url for more details. 
 
 After installing docker desktop on the system, run the command
 
-docker --version
 
-to check the version of docker installed on your system.
+### Build a docker image for a codebase using Dockerfile.
+**Navigate to the directory containing Dockerfile and use the following command to build an image.
 
-Run docker images to see the images present in docker in your system.
+`**command:** docker image build -t <dockerhubreponame/repo>:<imageName> <dirNameWhereDockerFileexists>
 
-docker images.
+example: docker image build -t badalexample/test imageName .
 
-### Create image 
-
-**command:** `docker image build -t <dockerhubreponame/repo>:<imageName> <dirNameWhereDockerFileexists>`
-
-example: `docker image build -t badalexample/test imageName .`
-
-where dot represents the current directory where this command is run
+where the dot represents the current directory where this command is run`
 
 Upload image to docker hub
 
