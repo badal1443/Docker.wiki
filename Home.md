@@ -42,6 +42,7 @@ Use the URL HTTP://localhost8080
 
 **Stop running container.**
 docker container stop container_name
+SIGTERM signal is sent to the container to gracefully terminate it, if it's not done in 10 mins, it will send SIGKILL signal.
 
 list the running container
 
