@@ -57,7 +57,9 @@ list the running container
 
 Running a container attached to the terminal.
 
-For example, running a shell as a main application in alpine Linux as a container attached to the terminal on mac.
+For example, running a shell as the main application in alpine Linux as a container attached to the terminal on mac.
 
 `docker container run -it --name alpine_shell alpine sh`
+
+*Note: If you want to exit out from a running container without terminating it (e.g. exit command will terminate container). Use Ctrl + P + Q command, and you will come to the terminal window without stopping or terminating the running container*
 
