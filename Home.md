@@ -47,9 +47,17 @@ SIGTERM signal is sent to the container to gracefully terminate it, if it's not 
 list the running container
 
 **Start a container**
-docker container start container_name
+`docker container start container_name or container_id`
 
 **Delete a container**
-docker container rm conatiner_name
+`docker container rm conatiner_name or container_id`
 
+
+----------------
+
+Running a container attached to the terminal.
+
+For example, running a shell as a main application in alpine Linux as a container attached to the terminal on mac.
+
+`docker container run -it --name alpine_shell alpine sh`
 
