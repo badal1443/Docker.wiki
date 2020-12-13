@@ -7,7 +7,8 @@ Recording all important commands and, use cases and fixes as I go along.
 Command | Description
 ------------ | -------------
 docker --version | Checks the version of docker installed on the system (node).
-docker images | lists all images present locally on the system
+docker images | lists all images present locally on the system.
+docker container ls -a | lists all containers. Visit this url for more details. https://docs.docker.com/engine/reference/commandline/container_ls/
 
 After installing docker desktop on the system, run the command
 
