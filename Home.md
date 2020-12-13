@@ -16,11 +16,11 @@ After installing docker desktop on the system, run the command
 ### Build a docker image for a codebase using Dockerfile.
 **Navigate to the directory containing Dockerfile and use the following command to build an image.
 
-`**command:** docker image build -t <dockerhubreponame/repo>:<imageName> <dirNameWhereDockerFileexists>
+`**command:** docker image build -t <dockerhubreponame/repo>:<imageName> <dirNameWhereDockerFileexists>`
 
-example: docker image build -t badalexample/test imageName .
+`example: docker image build -t badalexample/test imageName .`
 
-where the dot represents the current directory where this command is run`
+`where the dot represents the current directory where this command is run`
 
 Upload image to docker hub
 
