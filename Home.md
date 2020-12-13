@@ -7,8 +7,13 @@ Recording all important commands and, use cases and fixes as I go along.
 Command | Description
 ------------ | -------------
 docker --version | Checks the version of docker installed on the system (node).
-docker images | lists all images present locally on the system.
+docker image ls | lists all images present locally on the system.
 docker container ls -a | lists all containers. Visit this url for more details. https://docs.docker.com/engine/reference/commandline/container_ls/
+docker image push <dockerhubid>/<repo>:<imageName> | Pushes the created image on dockerhub.
+docker image rm <dockerhubid>/<repo>:<imageName> | Delete an image on the system.
+docker container stop container_name | Stops a running container.
+docker container rm container_name | removes a stopped container.
+docker container start containe_name| starts a stopped container.
 
 After installing docker desktop on the system, run the command
 
@@ -16,24 +21,34 @@ After installing docker desktop on the system, run the command
 ### Build a docker image for a codebase using Dockerfile.
 **Navigate to the directory containing Dockerfile and use the following command to build an image.
 
-`**command:** docker image build -t <dockerhubreponame/repo>:<imageName> <dirNameWhereDockerFileexists>`
+**Command:** 
+`docker image build -t <dockerhubid/dockerhubrepo>:<imageName> <dirNameWhereDockerFileexists>`
 
-`example: docker image build -t badalexample/test imageName .`
+**Example: **
+`docker image build -t badalexample/test imageName .`
 
-`where the dot represents the current directory where this command is run`
+where the dot represents the current directory where this command is run.
 
-Upload image to docker hub
+### Upload the built image to docker hub. (For this you'll need to sign up and sign in to the docker hub using docker desktop).
 
-Download and run image as container on local system
+Use this command to upload a created docker images on Dockerhub or any other repository like artifactory.
 
-Test the Containerized app.
+**Example:** 
+`docker image push <dockerhubid>/<repo>:<imageName>`
 
+**Download and run an image as a container.**
+`docker container run -d --name <givenName> -p 8000:8080 <dockerhubid>/<repo>:<imageName>`
+Use the URL HTTP://localhost8080
 
-Stop a container
+**Stop running container.**
+docker container stop container_name
 
 list the running container
 
-Start a container
+**Start a container**
+docker container start container_name
 
-Delete a container
+**Delete a container**
+docker container rm conatiner_name
+
 
