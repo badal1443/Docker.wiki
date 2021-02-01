@@ -15,6 +15,7 @@ docker container stop container_name | Stops a running container.
 docker container rm container_name | removes a stopped container.
 docker container start containe_name| starts a stopped container.
 docker container rm -f containe_name/ID| remove a running container.
+Ctrl + P + Q | To come out of a container without terminating it.
 
 After installing docker desktop on the system, run the command
 
